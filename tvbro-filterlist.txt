@@ -2,6 +2,7 @@
 
 ###dnsguide-modal-overlay
 ###bannerList
+##li.full
 !###viewCover
 !##img[src*="/banner/"]
 
