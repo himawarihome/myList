@@ -9,7 +9,7 @@ net##li.full
 com##.banner_wrap2
 
 ||bunny-video.com/js/ad_fetcher.js
-bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
+!bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
 
 ||static.cloudflareinsights.com/beacon.min.js
 ||bunny-video.com/player/assets/p2p-report.js
@@ -17,7 +17,7 @@ bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
 ||tracker.bunny-frame.online/c
 
 *$websocket,domain=bunny-video.com
-bunny-video.com##+js(set, p2pml, undefined)
+!bunny-video.com##+js(set, p2pml, undefined)
 
 ! bunny-video.com##+js(set, RTCPeerConnection , undefined)
 ! bunny-video.com##+js(set, WebSocket, undefined)
