@@ -1,11 +1,13 @@
 !/data/banner/$image
 
+!tvwiki
 net###dnsguide-modal-overlay
 net###bannerList
 net##li.full
 !###viewCover
 !##img[src*="/banner/"]
 
+!tvmon
 com##.banner_wrap2
 
 ||bunny-video.com/js/ad_fetcher.js
@@ -21,3 +23,6 @@ com##.banner_wrap2
 
 ! bunny-video.com##+js(set, RTCPeerConnection , undefined)
 ! bunny-video.com##+js(set, WebSocket, undefined)
+
+!zzaplix
+com##div.pp-wrap
