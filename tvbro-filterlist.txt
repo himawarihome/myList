@@ -1,4 +1,4 @@
-!/data/banner/$image
+/data/banner/$image
 
 !tvwiki
 net###dnsguide-modal-overlay
