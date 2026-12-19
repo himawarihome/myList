@@ -14,7 +14,7 @@ org##.video-banner-area
 
 !zzaplix
 com##.popup_mdd
-com##.pp-container
+com##div.pp-wrap
 
 ||bunny-video.com/js/ad_fetcher.js
 !bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
