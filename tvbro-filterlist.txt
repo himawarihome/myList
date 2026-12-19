@@ -1,20 +1,19 @@
 /data/banner/$image
 
 !tvwiki
-net###dnsguide-modal-overlay
-net###bannerList
-net##li.full
-!###viewCover
-!##img[src*="/banner/"]
+site###dnsguide-modal-overlay
+site###bannerList
+site##li.full
 
 !tvmon
 com##.banner_wrap2
 
 !hoohoo
-org###img_row_container
+org##.site-banner-strip
+org##.video-banner-area
 
 !zzaplix
-com##div.pp-wrap
+!com##div.pp-wrap
 
 ||bunny-video.com/js/ad_fetcher.js
 !bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
