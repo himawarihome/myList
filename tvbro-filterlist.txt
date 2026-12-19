@@ -16,6 +16,10 @@ org##.video-banner-area
 com##.popup_mdd
 com##div.pp-wrap
 
+!tvroom
+org##li.mb-lg-3.mb-sm-1.menu-item
+org##div.banners_area
+
 ||bunny-video.com/js/ad_fetcher.js
 !bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
 
