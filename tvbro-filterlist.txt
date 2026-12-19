@@ -13,7 +13,8 @@ org##.site-banner-strip
 org##.video-banner-area
 
 !zzaplix
-!com##div.pp-wrap
+com##.popup_mdd
+com###advertiseMain
 
 ||bunny-video.com/js/ad_fetcher.js
 !bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
