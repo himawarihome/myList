@@ -4,7 +4,7 @@
 
 !||bunny-video.com/js/ad_fetcher.js
 !bunny-video.com##+js(set, TVP_CONFIG.banner, undefined)
-bunny-video.com##+js(set, TVP_CONFIG.promo, undefined)
+!bunny-video.com##+js(set, TVP_CONFIG.promo, undefined)
 !bunny-video.com##.tvp-promo
 
 ||static.cloudflareinsights.com/beacon.min.js
